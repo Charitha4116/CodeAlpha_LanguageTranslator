@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Language Translator</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Theme Toggle -->
+
+    <button id="themeToggle" class="theme-btn">
+        🌙
+    </button>
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div class="logo">
+                🌍
+            </div>
+
+            <h1>AI Language Translator</h1>
+
+            <p>Translate text instantly into multiple languages.</p>
+
+        </header>
+
+        <!-- MAIN CARD -->
+
+        <div class="card">
+
+            <!-- INPUT -->
+
+            <div class="input-section">
+
+                <div class="section-title">
+
+                    <i class="fa-solid fa-keyboard"></i>
+
+                    <span>Enter Text</span>
+
+                </div>
+
+                <textarea
+                    id="inputText"
+                    placeholder="Type your text here..."></textarea>
+
+                <div class="character-counter">
+
+                    <span id="charCount">0 Characters</span>
+
+                </div>
+
+            </div>
+
+            <!-- LANGUAGE -->
+
+            <div class="language-section">
+
+                <div class="language-box">
+
+                    <label>Source Language</label>
+
+                    <select id="sourceLanguage"></select>
+
+                </div>
+
+                <div class="swap-container">
+
+                    <button id="swapBtn">
+
+                        <i class="fa-solid fa-right-left"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="language-box">
+
+                    <label>Target Language</label>
+
+                    <select id="targetLanguage"></select>
+
+                </div>
+
+            </div>
+
+            <!-- TRANSLATE -->
+
+            <div class="translate-section">
+
+                <button id="translateBtn">
+
+                    <span id="translateText">
+
+                        <i class="fa-solid fa-language"></i>
+
+                        Translate
+
+                    </span>
+
+                </button>
+
+            </div>
+
+            <!-- OUTPUT -->
+
+            <div class="output-section">
+
+                <div class="section-title">
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                    <span>Translated Text</span>
+
+                </div>
+
+                <textarea
+                    id="translatedText"
+                    placeholder="Translation will appear here..."
+                    readonly></textarea>
+
+            </div>
+
+            <!-- ACTION BUTTONS -->
+
+            <div class="action-buttons">
+
+                <button id="copyBtn">
+
+                    <i class="fa-solid fa-copy"></i>
+
+                    Copy
+
+                </button>
+
+
+                <button id="downloadBtn">
+
+                    <i class="fa-solid fa-download"></i>
+
+                    Download
+
+                </button>
+
+                <button id="clearBtn">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                    Clear
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- HISTORY -->
+
+        <div class="history-card">
+
+            <div class="history-header">
+
+                <h2>
+
+                    🕒 Translation History
+
+                </h2>
+
+                <button id="clearHistoryBtn">
+
+                    Clear History
+
+                </button>
+
+            </div>
+
+            <div id="historyList">
+
+                <p class="empty-history">
+
+                    No translations yet.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="languages.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

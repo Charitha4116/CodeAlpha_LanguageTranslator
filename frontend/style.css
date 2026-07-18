@@ -1,0 +1,954 @@
+/*=========================================================
+    AI LANGUAGE TRANSLATOR
+    style.css - Part 1
+=========================================================*/
+
+/*==============================
+    RESET
+==============================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:"Poppins",sans-serif;
+
+}
+
+body{
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+    min-height:100vh;
+
+    padding:40px;
+
+}
+
+/*==============================
+    CONTAINER
+==============================*/
+
+.container{
+
+    max-width:1100px;
+
+    margin:auto;
+
+}
+
+/*==============================
+    HEADER
+==============================*/
+
+.header{
+
+    text-align:center;
+
+    color:#fff;
+
+    margin-bottom:30px;
+
+}
+
+.logo{
+
+    font-size:60px;
+
+    margin-bottom:10px;
+
+}
+
+.header h1{
+
+    font-size:40px;
+
+    font-weight:700;
+
+}
+
+.header p{
+
+    margin-top:10px;
+
+    opacity:.9;
+
+}
+
+/*==============================
+    MAIN CARD
+==============================*/
+
+.card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+    margin-bottom:30px;
+
+}
+
+/*==============================
+    SECTION TITLE
+==============================*/
+
+.section-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    margin-bottom:12px;
+
+    color:#1e3a8a;
+
+}
+
+/*==============================
+    INPUT
+==============================*/
+
+.input-section{
+
+    margin-bottom:25px;
+
+}
+
+textarea{
+
+    width:100%;
+
+    min-height:170px;
+
+    resize:vertical;
+
+    border:2px solid #dbeafe;
+
+    border-radius:15px;
+
+    padding:15px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+textarea:focus{
+
+    border-color:#2563eb;
+
+}
+
+.character-counter{
+
+    text-align:right;
+
+    margin-top:8px;
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+/*==============================
+    LANGUAGE SECTION
+==============================*/
+
+.language-section{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin:25px 0;
+
+}
+
+.language-box{
+
+    flex:1;
+
+}
+
+.language-box label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#1e3a8a;
+
+    font-weight:600;
+
+}
+
+.language-box select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:2px solid #dbeafe;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    outline:none;
+
+    cursor:pointer;
+
+}
+
+.language-box select:focus{
+
+    border-color:#2563eb;
+
+}
+
+/*==============================
+    SWAP BUTTON
+==============================*/
+
+.swap-container{
+
+    display:flex;
+
+    align-items:flex-end;
+
+}
+
+#swapBtn{
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+#swapBtn:hover{
+
+    transform:rotate(180deg);
+
+}
+
+/*==============================
+    TRANSLATE BUTTON
+==============================*/
+
+.translate-section{
+
+    text-align:center;
+
+    margin:25px 0;
+
+}
+
+#translateBtn{
+
+    border:none;
+
+    padding:15px 45px;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#translateBtn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+#translateBtn:disabled{
+
+    opacity:.7;
+
+    cursor:not-allowed;
+
+}
+
+/*==============================
+    OUTPUT
+==============================*/
+
+.output-section{
+
+    margin-top:20px;
+
+}
+/*=========================================================
+    AI LANGUAGE TRANSLATOR
+    style.css - Part 2
+=========================================================*/
+
+/*==============================
+    ACTION BUTTONS
+==============================*/
+
+.action-buttons{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+
+    margin-top:25px;
+
+}
+
+.action-buttons button{
+
+    border:none;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    background:#f1f5f9;
+
+    color:#1e293b;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.action-buttons button:hover{
+
+    background:#2563eb;
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+}
+
+/*==============================
+    HISTORY CARD
+==============================*/
+
+.history-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+.history-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.history-header h2{
+
+    color:#1e3a8a;
+
+    font-size:24px;
+
+}
+
+#clearHistoryBtn{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    background:#ef4444;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#clearHistoryBtn:hover{
+
+    background:#dc2626;
+
+}
+
+#historyList{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.history-item{
+
+    background:#f8fafc;
+
+    border-left:5px solid #2563eb;
+
+    padding:15px;
+
+    border-radius:12px;
+
+}
+
+.history-item strong{
+
+    color:#2563eb;
+
+}
+
+.empty-history{
+
+    text-align:center;
+
+    color:#64748b;
+
+    padding:25px;
+
+}
+
+/*==============================
+    THEME BUTTON
+==============================*/
+
+.theme-btn{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    transition:.3s;
+
+    z-index:1000;
+
+}
+
+.theme-btn:hover{
+
+    transform:scale(1.1);
+
+}
+
+/*==============================
+    TOAST
+==============================*/
+
+.toast{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    padding:15px 20px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    animation:slideIn .35s ease;
+
+    z-index:99999;
+
+}
+
+@keyframes slideIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(100px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==============================
+    DARK MODE
+==============================*/
+
+body.dark{
+
+    background:linear-gradient(135deg,#111827,#1f2937);
+
+    color:#fff;
+
+}
+
+body.dark .card,
+
+body.dark .history-card{
+
+    background:#1e293b;
+
+    color:#fff;
+
+}
+
+body.dark textarea{
+
+    background:#334155;
+
+    color:#fff;
+
+    border-color:#475569;
+
+}
+
+body.dark textarea::placeholder{
+
+    color:#cbd5e1;
+
+}
+
+body.dark select{
+
+    background:#334155;
+
+    color:#fff;
+
+    border-color:#475569;
+
+}
+
+body.dark .section-title,
+
+body.dark .language-box label,
+
+body.dark .history-header h2{
+
+    color:#fff;
+
+}
+
+body.dark .action-buttons button{
+
+    background:#334155;
+
+    color:#fff;
+
+}
+
+body.dark .action-buttons button:hover{
+
+    background:#2563eb;
+
+}
+
+body.dark .history-item{
+
+    background:#334155;
+
+}
+
+body.dark .theme-btn{
+
+    background:#334155;
+
+    color:#fff;
+
+}
+
+/*==============================
+    SCROLLBAR
+==============================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#dbeafe;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+/*=========================================================
+    AI LANGUAGE TRANSLATOR
+    style.css - Part 3
+=========================================================*/
+
+/*==============================
+    RESPONSIVE DESIGN
+==============================*/
+
+@media (max-width:900px){
+
+    .container{
+
+        width:100%;
+
+    }
+
+    .language-section{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+        gap:15px;
+
+    }
+
+    .swap-container{
+
+        justify-content:center;
+
+    }
+
+    #swapBtn{
+
+        transform:rotate(90deg);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    body{
+
+        padding:20px;
+
+    }
+
+    .header h1{
+
+        font-size:32px;
+
+    }
+
+    .logo{
+
+        font-size:50px;
+
+    }
+
+    .card,
+
+    .history-card{
+
+        padding:20px;
+
+    }
+
+    .action-buttons{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    #translateBtn{
+
+        width:100%;
+
+    }
+
+}
+
+@media (max-width:500px){
+
+    body{
+
+        padding:15px;
+
+    }
+
+    .header h1{
+
+        font-size:28px;
+
+    }
+
+    .header p{
+
+        font-size:14px;
+
+    }
+
+    textarea{
+
+        min-height:140px;
+
+        font-size:15px;
+
+    }
+
+    .action-buttons{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .theme-btn{
+
+        width:48px;
+
+        height:48px;
+
+        font-size:20px;
+
+    }
+
+}
+
+/*==============================
+    BUTTON EFFECTS
+==============================*/
+
+button{
+
+    transition:all .25s ease;
+
+}
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+/*==============================
+    INPUT EFFECTS
+==============================*/
+
+textarea,
+
+select{
+
+    transition:all .3s ease;
+
+}
+
+textarea:hover,
+
+select:hover{
+
+    border-color:#60a5fa;
+
+}
+
+/*==============================
+    CARD ANIMATION
+==============================*/
+
+.card,
+
+.history-card{
+
+    animation:fadeUp .6s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==============================
+    HEADER ANIMATION
+==============================*/
+
+.header{
+
+    animation:fadeDown .7s ease;
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==============================
+    TEXTAREA AUTO SCROLL
+==============================*/
+
+textarea{
+
+    overflow-y:auto;
+
+}
+
+/*==============================
+    REMOVE OUTLINES
+==============================*/
+
+button,
+
+textarea,
+
+select{
+
+    outline:none;
+
+}
+
+/*==============================
+    SMOOTH SCROLL
+==============================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/*==============================
+    FOOTER SPACE
+==============================*/
+
+body{
+
+    padding-bottom:50px;
+
+}
+
+/*==============================
+    END OF FILE
+==============================*/
